@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+    
+}
+
+body {
+    background-color: aquamarine;
+    margin: 0;
+}
+
+.aviso {
+    text-align: center;
+    padding: 5px;
+    background-color: #f2f2f2;
+    padding: 11px 0;
+}
+
+.cabecera {
+    background-color: #ddd;
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 2rem;
+    align-items: center;
+    gap: 2rem;
+}
+
+
+.logo img {
+    width: 250px;
+    height: auto;
+}
+
+.buscador label {
+    display: none;
+}
+
+.cabecera form {
+    flex-basis: 740px;
+    flex-grow: 1;
+}
+
+#busqueda {
+    padding: 1rem ;
+    border: none;
+    min-width: 65%;
+}
+
+.buscador button {
+    background-color: transparent;
+    border: none;
+    padding: 0.9rem;
+    position: relative;
+    left: -40px;
+}
+
+.accesos a {
+    text-decoration: none;
+    color: black;
+    margin: 20px;
+}
+
+
+
+nav div {
+    background-color: black;
+    color: white;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav div a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.promocion {
+    display: flex;
+    justify-content: space-around;
+}
