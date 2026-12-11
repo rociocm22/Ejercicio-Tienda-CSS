@@ -1,6 +1,6 @@
 * {
     box-sizing: border-box;
-    
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
@@ -77,6 +77,73 @@ nav div a {
 }
 
 .promocion {
+    background-color: white;
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
+    gap: 50px;
+    padding: 10px 0;
+    text-transform: uppercase;
+    font-size: 12px;
+    align-items: center;
 }
+
+.promocion a {
+    text-decoration: none;
+    color: #f2f2f2;
+    background-color: red;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.promocion div span{
+    display: flex;
+    flex-direction: column; 
+    /*display:block*/
+}
+
+.promocion span {
+    color: red;
+    font-weight: 600;
+}
+
+/* promocion > strong*/
+.promocion .codigo {
+    letter-spacing: 2px;   
+    border: 1px solid gray;
+    border-radius: 20px;
+    padding: 10px 20px;
+    background-color: rgb(248, 248, 248);
+}
+
+.principal picture img{
+    width: 100%;
+    height: auto;
+    position: absolute;
+}
+
+.principal-texto {
+    display: block;
+    position: relative;
+    color: white;
+    top: 60px;
+    left: 60px;
+    text-transform: uppercase;
+    width: 40%;
+}
+
+
+.principal-texto a {
+    padding: 10px 15px;
+    border: 1.5px solid white;
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    width: 105px;
+}
+
+.principal-texto img {
+    width: 70px;
+    height: auto;
+
+}
+ 
