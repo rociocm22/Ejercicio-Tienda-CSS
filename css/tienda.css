@@ -106,6 +106,7 @@ nav div a {
     font-weight: 600;
 }
 
+
 /* promocion > strong*/
 .promocion .codigo {
     letter-spacing: 2px;   
@@ -115,10 +116,30 @@ nav div a {
     background-color: rgb(248, 248, 248);
 }
 
+.promocion {
+    position: relative;
+}
+
+.principal {
+    position: relative;
+}
+
+
 .principal picture img{
     width: 100%;
     height: auto;
     position: absolute;
+    
+}
+
+.campana .boton-claro {
+    background-color: transparent;
+    padding: 10px 20px;
+    border: 1.5px solid white;
+}
+
+.campana {
+    text-decoration: none;
 }
 
 .principal-texto {
@@ -146,4 +167,141 @@ nav div a {
     height: auto;
 
 }
+
+.contenedor {
+    position: relative;
+}
+
+.campanas {
+    margin-top: 100px;
+    background-color: grey;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    position: relative;
+    color: white;
+    gap: 20px;
+}
+
+.campana {
+    background-color: blue;
+    height: auto;
+    padding: 20px;
+    flex-grow: 1;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.campana p {
+    margin-bottom: 100px;
+}
+
+/*flex-grow: 1; si hay sitio que se ensanchen lo mas que puedan*/
+.campana h2 {
+    text-transform: uppercase;
+    
+}
+
+
+.campanas .boton-claro {
+    color: white;
+    text-decoration: none;
+}
+
+.marcas img {
+    width: 90px;
+}
+
+.campana-saucony {
+    background-image: url(../imgs/NOVEDADES\ RUNNING.jpg);
+}
+.campana-nike {
+    background-image: url(../imgs/RUNNING.jpg);
+}
+.campana-met {
+    background-image: url(../imgs/RUNNING.jpg);
+}
+
+
+
+.marcas {
+    background-color: grey;
+    display: flex;
+    justify-content: space-around;
+}
+
+
+
+#running h2 {
+    margin-top: 100px;
+    margin-left: 20px;
+    
+}
+
+.productos {
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    background-color: grey;
+}
+
+.producto img {
+    width: 100%;
+}
+
+.producto {
+    width: 450px;
+}
+
+.producto strong {
+    color: red;
+}/*
+.categorias {
+    display: flex;
+    margin: 20px 0;
+    justify-content: space-evenly;
+    position: relative;
+}
+
+
+
+.tarjeta-imagen span {
+    position: relative;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+*/
+
+.categorias {
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    gap: 20px;
+}
+
+.categorias a {
+    display: block;
+    width: 100%;
+    background-color: bisque;
+    align-items: center;
+    justify-content: center;
+}
+
+.categorias a img {
+    width: 100%;
+    display: block;
+}
+
+.destacado div
+
+.categorias a span {
+    
+}
+
+
+
+
+
  
